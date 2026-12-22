@@ -1,6 +1,6 @@
 ### Build
 ```bash
-make -C src/boot/<br>
-make -C src/main/<br>
-make -C src/main/ run<br>
+make -C src/boot/
+make -C src/main/
+make -C src/main/ run
 ```
